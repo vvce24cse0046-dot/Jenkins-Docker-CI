@@ -1,1 +1,1 @@
-print("rateeksha acharya")
+print("prateeksha acharya")
